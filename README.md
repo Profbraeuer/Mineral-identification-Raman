@@ -33,7 +33,7 @@ Mineral-identification-Raman/<br>
 │  │   └──pretrained_serds_backgroundrejection.h5<br>
 │  ├──Function_pre_processing.py<br>
 │  └──Main_pre_processing.py<br>
-├──README.md<br>
+└──README.md<br>
 
 By cloning the repository 'Mineral-identification-Raman' and then changing the working directory to 'Pre-processing' in the IDE, run the 'Main_pre_processing.py' file.
 
