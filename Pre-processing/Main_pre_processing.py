@@ -93,9 +93,9 @@ wavelength = np.array(df_fingerprint_1.iloc[0:,0])
 
 
 fig,ax=plt.subplots()
-ax.plot(wavelength,intensity_785_1,linewidth = 2,label='Fingerprint region 1')
-ax.plot(wavelength,intensity_785_2,linewidth = 2,label='Fingerprint region 2')
-ax.plot(wavelength,intensity_671,linewidth = 2,label='Large Ramanshift region')
+ax.plot(wavelength,intensity_785_1,linewidth = 2,label='$\mathregular{λ_{Ex.}}$ (783.9 nm)')
+ax.plot(wavelength,intensity_785_2,linewidth = 2,label='$\mathregular{λ_{Ex.}}$ (784.5 nm)')
+ax.plot(wavelength,intensity_671,linewidth = 2,label='$\mathregular{λ_{Ex.}}$ (671 nm)')
 ax.set_xlabel('Wavelength/nm',fontsize=24)
 ax.set_ylabel('Intensity/Counts',fontsize=24)
 ax.set_title('Raw spectra',fontsize=24)

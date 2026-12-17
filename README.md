@@ -11,10 +11,11 @@ Dhiraj Gokuladas
 ### Python version
 3.6 or 3.9
 
-### Citation
+### How to cite
 If you use any part of this repository — including source code, measurement data, scripts, or derived outputs — in academic publications, reports, technical documents, or other research, please cite:
 
-**Gokuladas, Dhiraj, et al. "A Raman measurement and pre-processing method for the fast in situ identification of minerals." Minerals 15.12 (2025): 1316. https://doi.org/10.3390/min15121316**
+1.Repository: 
+2.Publication: **Gokuladas, Dhiraj, et al. "A Raman measurement and pre-processing method for the fast in situ identification of minerals." Minerals 15.12 (2025): 1316. https://doi.org/10.3390/min15121316**
 
 ### Structure and running the code
 Mineral-identification-Raman/<br>
