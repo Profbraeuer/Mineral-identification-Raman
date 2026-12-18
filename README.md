@@ -14,7 +14,7 @@ Dhiraj Gokuladas
 ### How to cite
 If you use any part of this repository — including source code, measurement data, scripts, or derived outputs — in academic publications, reports, technical documents, or other research, please cite:
 
-1.Repository: 
+1.Repository: **Gokuladas, D. (2026). Mineral-identification-Raman [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25330689**<br>
 2.Publication: **Gokuladas, Dhiraj, et al. "A Raman measurement and pre-processing method for the fast in situ identification of minerals." Minerals 15.12 (2025): 1316. https://doi.org/10.3390/min15121316**
 
 ### Structure and running the code
