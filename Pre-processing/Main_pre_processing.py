@@ -1,6 +1,6 @@
 #Author: Dhiraj Gokuladas
 #Related publication: Gokuladas, D., Sohr, J., Braeuer, A. S., & Freyer, D. (2025). A Raman measurement and pre-processing method for the fast in situ identification of minerals. Minerals, 15(12), 1316.
-#Python version: 3.6 or 3.9
+#Python version: 3.6
 import numpy as np
 import pandas as pd
 import tensorflow as tf
