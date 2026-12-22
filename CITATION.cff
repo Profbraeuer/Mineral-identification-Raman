@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: "Gokuladas"
     given-names: "Dhiraj"
+    orcid: "https://orcid.org/0009-0002-0911-4947"
 doi: "10.5281/zenodo.25330689"
 repository-code: "https://github.com/Profbraeuer/Mineral-identification-Raman"
 license-url: "https://github.com/Profbraeuer/Mineral-identification-Raman/blob/main/LICENSE"
